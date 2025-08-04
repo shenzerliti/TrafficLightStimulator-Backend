@@ -17,6 +17,10 @@ connectDB(); // Call the function
 // Routes
 app.use('/api/codes', codeRoutes);
 
+app.get('/', (req, res) => {
+  res.send('🚀 Backend is running! Use /api/codes to interact with the API.');
+});
+
 // Start server
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
